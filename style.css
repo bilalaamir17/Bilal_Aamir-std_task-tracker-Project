@@ -1,0 +1,279 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eef2f8;
+    color: #26334a;
+    padding: 35px 20px;
+}
+
+.dashboard {
+    max-width: 950px;
+    margin: auto;
+    background: #ffffff;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 12px 40px rgba(30, 50, 90, 0.10);
+}
+
+.header {
+    background: linear-gradient(120deg, #243b70, #4966b2);
+    color: white;
+    padding: 35px 45px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.welcome {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #c9d6ff;
+    margin-bottom: 10px;
+}
+
+.header h1 {
+    font-size: 36px;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #e0e7ff;
+    font-size: 14px;
+}
+
+.date-box {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 15px 20px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.date-box span {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 1px;
+    margin-bottom: 6px;
+}
+
+.date-box strong {
+    font-size: 22px;
+}
+
+.overview {
+    padding: 35px 45px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    background: #f8faff;
+}
+
+.overview-text h2 {
+    font-size: 23px;
+    margin-bottom: 9px;
+}
+
+.overview-text p {
+    color: #78849a;
+    font-size: 14px;
+}
+
+.progress-card {
+    width: 310px;
+    background: white;
+    padding: 18px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(30, 50, 90, 0.06);
+}
+
+.progress-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+    font-size: 12px;
+}
+
+.progress-info strong {
+    color: #4966b2;
+}
+
+.progress-bar {
+    height: 9px;
+    background: #e8edf7;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 10px;
+}
+
+.progress-fill {
+    width: 75%;
+    height: 100%;
+    background: linear-gradient(90deg, #4966b2, #55b9a7);
+    border-radius: 20px;
+}
+
+.progress-card small {
+    color: #8994a7;
+    font-size: 11px;
+}
+
+.tasks-section {
+    padding: 35px 45px;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.section-heading h2 {
+    font-size: 21px;
+    margin-bottom: 7px;
+}
+
+.section-heading p {
+    font-size: 13px;
+    color: #8994a7;
+}
+
+.task-count {
+    background: #eaf0ff;
+    color: #4966b2;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.task-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.task-card {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 19px;
+    border: 1px solid #e9edf5;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.task-card:hover {
+    transform: translateY(-3px);
+    border-color: #9aaddd;
+    box-shadow: 0 6px 18px rgba(30, 50, 90, 0.07);
+}
+
+.task-icon {
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.programming {
+    background: #e8edff;
+    color: #4966b2;
+}
+
+.database {
+    background: #e3f7f1;
+    color: #269b7c;
+}
+
+.notes {
+    background: #fff2df;
+    color: #d28a30;
+}
+
+.task-details {
+    flex: 1;
+}
+
+.task-details h3 {
+    font-size: 15px;
+    margin-bottom: 7px;
+}
+
+.task-details p {
+    font-size: 12px;
+    color: #8994a7;
+    margin-bottom: 7px;
+}
+
+.due-date {
+    font-size: 11px;
+    color: #4966b2;
+}
+
+.task-check input {
+    width: 19px;
+    height: 19px;
+    accent-color: #4966b2;
+    cursor: pointer;
+}
+
+footer {
+    background: #f8faff;
+    text-align: center;
+    padding: 20px;
+    color: #8994a7;
+    font-size: 12px;
+}
+
+/* Responsive design */
+@media (max-width: 650px) {
+    body {
+        padding: 15px 10px;
+    }
+
+    .header {
+        padding: 28px 22px;
+    }
+
+    .header h1 {
+        font-size: 29px;
+    }
+
+    .date-box {
+        padding: 12px;
+    }
+
+    .overview {
+        padding: 25px 22px;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .progress-card {
+        width: 100%;
+    }
+
+    .tasks-section {
+        padding: 25px 18px;
+    }
+
+    .task-card {
+        gap: 12px;
+        padding: 14px 10px;
+    }
+
+    .task-details h3 {
+        font-size: 13px;
+    }
+}
